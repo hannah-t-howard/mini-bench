@@ -1,0 +1,5 @@
+# mini-bench (hannah-t-howard): Personal setup and utility scripts.
+[init]
+	defaultBranch = main
+[pull]
+	rebase = true
