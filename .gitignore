@@ -1,0 +1,6 @@
+# local ignores - hannah-t-howard
+.DS_Store
+*.local
+.pytest_cache/
+*.swp
+tmp/
